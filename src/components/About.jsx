@@ -1,54 +1,35 @@
-const About = () => {
+import Education from "./Education";
+
+const About = ({ t }) => {
   return (
-    <section className="about-section" id="about">
-      <div className="section-label">01 / ABOUT</div>
+    <section className="about-section" id="about" data-scroll-reveal>
+      <div className="section-label">{t.aboutLabel}</div>
 
       <div className="about-content">
         <div>
           <h2 className="about-title">
-            MORE THAN
-            <span>JUST CODE.</span>
+            {t.aboutTitle[0]}
+            {t.aboutTitle[1] && <span>{t.aboutTitle[1]}</span>}
           </h2>
         </div>
 
         <div className="about-text">
-          <p>
-            I'm <strong>Kim Yến</strong>, a Software Engineering student who is
-            interested in Software Testing, Quality Assurance and Frontend
-            Development.
-          </p>
-
-          <p>
-            I enjoy understanding how a product works, finding problems, testing
-            different scenarios and improving the experience for users.
-          </p>
-
-          <p>
-            Currently, I'm building my skills in
-            <span className="about-highlight">
-              Manual Testing, API Testing, SQL
-            </span>
-            and modern Frontend development.
-          </p>
+          {t.about.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
         </div>
       </div>
 
       <div className="about-info">
-        <div>
-          <span>LOCATION</span>
-          <strong>CAN THO, VIETNAM</strong>
-        </div>
-
-        <div>
-          <span>FIELD</span>
-          <strong>SOFTWARE ENGINEERING</strong>
-        </div>
-
-        <div>
-          <span>FOCUS</span>
-          <strong>QA / TESTING / FRONTEND</strong>
-        </div>
+        {t.aboutInfo.map(([label, value]) => (
+          <div key={label}>
+            <span>{label}</span>
+            <strong>{value}</strong>
+          </div>
+        ))}
       </div>
+
+      <Education t={t} />
     </section>
   );
 };

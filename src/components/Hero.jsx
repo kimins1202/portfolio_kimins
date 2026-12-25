@@ -1,6 +1,6 @@
 import avatar from "../assets/avatar.svg";
 
-const Hero = () => {
+const Hero = ({ t }) => {
   return (
     <section className="hero-section" id="home">
       <div className="hero-glow"></div>
@@ -13,14 +13,17 @@ const Hero = () => {
           <div className="hero-top">
             <span className="hero-status-dot"></span>
 
-            <span>AVAILABLE FOR INTERNSHIP</span>
+            <span>{t.status}</span>
           </div>
 
           <div className="hero-main">
-            <p className="hero-eyebrow">SOFTWARE ENGINEERING STUDENT</p>
+            <p className="hero-eyebrow">{t.eyebrow}</p>
 
             {/* MAIN NAME */}
-            <h1 className="hero-title">KIMINS</h1>
+            <h1 className="hero-title">
+              <span>KIM</span>
+              <span className="hero-title-accent">INS</span>
+            </h1>
 
             {/* REAL NAME */}
             <p className="hero-real-name">Nguyễn Kim Yến</p>
@@ -29,27 +32,26 @@ const Hero = () => {
             <div className="hero-role">
               <span className="hero-role-line"></span>
 
-              <span>QA / TESTER</span>
+              <span>{t.role}</span>
 
-              <span className="hero-role-divider">×</span>
+              <span className="hero-role-divider">{t.divider}</span>
 
-              <span>FRONTEND</span>
+              <span>{t.roleSecond}</span>
             </div>
 
             {/* DESCRIPTION */}
             <p className="hero-description">
-              I find bugs before users do.
-              <br />I build interfaces that people enjoy using.
+              {t.description}
             </p>
 
             {/* BUTTONS */}
             <div className="hero-actions">
               <a href="#projects" className="hero-button hero-button-primary">
-                VIEW PROJECTS
+                {t.viewProjects}
               </a>
 
               <a href="#contact" className="hero-button hero-button-secondary">
-                CONTACT ME
+                {t.contactMe}
               </a>
             </div>
           </div>
@@ -72,21 +74,13 @@ const Hero = () => {
           </div>
 
           <div className="hero-side-text">
-            <span>TEST</span>
-            <span>CREATE</span>
-            <span>IMPROVE</span>
+            {t.side.map((item) => (
+              <span key={item}>{item}</span>
+            ))}
           </div>
         </div>
       </div>
 
-      {/* =========================
-          BOTTOM
-      ========================== */}
-      <div className="hero-bottom">
-        <span>SCROLL TO EXPLORE</span>
-
-        <span className="hero-number">01</span>
-      </div>
     </section>
   );
 };

@@ -1,57 +1,32 @@
-const skills = [
-  {
-    number: "01",
-    title: "TESTING",
-    items: [
-      "Manual Testing",
-      "Test Case Design",
-      "Bug Reporting",
-      "Regression Testing",
-    ],
-  },
-  {
-    number: "02",
-    title: "API & DATA",
-    items: ["Postman", "REST API", "SQL", "Database Testing"],
-  },
-  {
-    number: "03",
-    title: "FRONTEND",
-    items: ["HTML / CSS", "JavaScript", "React", "Vue.js"],
-  },
-  {
-    number: "04",
-    title: "TOOLS",
-    items: ["Git / GitHub", "Jira", "Figma", "VS Code"],
-  },
-];
+import TechnologyLogo from "./TechnologyLogo";
 
-const Skills = () => {
+const Skills = ({ t }) => {
   return (
-    <section className="skills-section" id="skills">
+    <section className="skills-section" id="skills" data-scroll-reveal>
       <div className="skills-header">
-        <div className="section-label">02 / ARSENAL</div>
+        <div className="section-label">{t.skillsLabel}</div>
 
         <h2 className="skills-title">
-          MY <span>SKILLS</span>
+          {t.skillsTitle[0]}
+          {t.skillsTitle[1] && <span> {t.skillsTitle[1]}</span>}
         </h2>
       </div>
 
       <div className="skills-grid">
-        {skills.map((skill) => (
-          <div className="skill-card" key={skill.number}>
+        {t.skills.map((skill, index) => (
+          <div className="skill-card" key={skill[0]}>
             <div className="skill-card-top">
-              <span>{skill.number}</span>
+              <span>{String(index + 1).padStart(2, "0")}</span>
               <span className="skill-line"></span>
             </div>
 
-            <h3>{skill.title}</h3>
+            <h3>{skill[0]}</h3>
 
             <ul>
-              {skill.items.map((item) => (
+              {skill.slice(1).map((item) => (
                 <li key={item}>
-                  <span className="skill-dot"></span>
-                  {item}
+                  <TechnologyLogo name={item} reserveSpace />
+                  <span>{item}</span>
                 </li>
               ))}
             </ul>
