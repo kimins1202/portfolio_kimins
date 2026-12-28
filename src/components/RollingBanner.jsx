@@ -2,7 +2,7 @@ import { Fragment } from "react";
 import duck from "../assets/duck-cursor.svg";
 import duckVariant from "../assets/duck-cursor-link.svg";
 
-const ducks = Array.from({ length: 16 }, (_, index) => index);
+const ducks = Array.from({ length: 15 }, (_, index) => index);
 
 const RollingBanner = () => {
   return (
@@ -25,7 +25,7 @@ const RollingBanner = () => {
                     alt=""
                   />
                 </span>
-                {(index + 1) % 4 === 0 && <span className="rolling-word">KIMINS</span>}
+                {(index + 1) % 3 === 0 && <span className="rolling-word">KIMINS</span>}
               </Fragment>
             ))}
           </div>

@@ -1495,6 +1495,7 @@ section {
     min-height: 100svh;
     padding-top: max(78px, min(13svh, 118px));
     padding-bottom: min(4svh, 42px);
+    justify-content: flex-start;
   }
 
   .hero-grid {
@@ -3459,8 +3460,11 @@ a.contact-card:hover {
     color 0.25s ease,
     opacity 0.25s ease,
     transform 0.25s ease;
+}
 
-
+.project-cover-hint svg {
+  margin-left: 6px;
+  vertical-align: -2px;
 }
 
 .project-cover:hover .project-cover-hint,
@@ -4135,8 +4139,9 @@ input[type="submit"]:hover {
 }
 
 .experience-card {
-  grid-template-columns: minmax(0, 1fr);
-  gap: 0;
+  grid-template-columns: minmax(180px, 0.34fr) minmax(0, 1.66fr);
+  align-items: start;
+  gap: clamp(20px, 4vw, 48px);
   padding: 0;
   border: 0;
 }
@@ -4146,6 +4151,7 @@ input[type="submit"]:hover {
   position: static;
   width: fit-content;
   max-width: 100%;
+  margin-top: clamp(22px, 3.2vw, 42px);
   padding: 17px 18px;
   border: 1px solid var(--border);
   border-left: 2px solid var(--accent);
@@ -4316,6 +4322,7 @@ input[type="submit"]:hover {
   .experience-period {
     position: static;
     width: fit-content;
+    margin-top: 0;
   }
 
   .experience-main {
@@ -4487,16 +4494,16 @@ body,
 /* Fit the Hero to available viewport height and keep action buttons balanced */
 .hero-section {
   min-height: 100svh;
-  padding-top: clamp(88px, 13vh, 118px);
+  padding-top: max(88px, min(10svh, 108px));
   padding-bottom: clamp(24px, 4vh, 42px);
 }
 
 .hero-grid {
-  min-height: min(620px, calc(100svh - 170px));
+  min-height: min(550px, calc(100svh - 140px));
 }
 
 .hero-visual {
-  min-height: min(570px, calc(100svh - 170px));
+  min-height: min(550px, calc(100svh - 180px));
 }
 
 .hero-actions {
@@ -4536,8 +4543,9 @@ body,
 
 @media (max-width: 700px) {
   .hero-section {
-    min-height: 100svh;
-    padding-top: 84px;
+    min-height: auto;
+    justify-content: flex-start;
+    padding-top: 100px;
     padding-bottom: 22px;
   }
 
@@ -4545,7 +4553,6 @@ body,
     min-height: 0;
     gap: 0;
   }
-
 
   .hero-title {
     font-size: clamp(60px, 17vw, 92px);
@@ -6288,8 +6295,13 @@ body,
 
 :root[data-theme="light"] .hero-section {
   background:
-    radial-gradient(ellipse at 78% 38%, rgba(40, 121, 107, 0.09), transparent 36%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.24), rgba(231, 240, 236, 0.48));
+    radial-gradient(ellipse at 78% 38%, rgba(40, 121, 107, 0.19), transparent 36%),
+    radial-gradient(ellipse at 14% 88%, rgba(40, 121, 107, 0.11), transparent 38%),
+    linear-gradient(180deg, #f5f9f6, #e5efea);
+}
+
+:root[data-theme="light"] .hero-glow {
+  opacity: 0.12;
 }
 
 :root[data-theme="light"] .rolling-banner {

@@ -13,10 +13,10 @@ const Experience = ({ t }) => {
       </div>
 
       <article className="experience-card">
+        <div className="experience-period">{t.experiencePeriod}</div>
         <div className="experience-main">
           <div className="experience-heading">
             <h3>{t.experienceRole}</h3>
-            <div className="experience-period">{t.experiencePeriod}</div>
           </div>
           <strong>
             {t.experienceCompany} · {t.experienceLocation}

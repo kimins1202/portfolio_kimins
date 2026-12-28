@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { ArrowUpRight } from "lucide-react";
 import TechnologyLogo from "./TechnologyLogo";
 
 const projectCoverImages = [
@@ -73,7 +74,10 @@ const Projects = ({ t }) => {
                   />
                 ))}
                 <span className="project-cover-content">
-                  <span className="project-cover-hint">{t.openProjectDetails}</span>
+                  <span className="project-cover-hint">
+                    {t.openProjectDetails}
+                    <ArrowUpRight size={12} aria-hidden="true" />
+                  </span>
                 </span>
               </button>
               <span className="project-category">{project[0]}</span>
@@ -105,7 +109,9 @@ const Projects = ({ t }) => {
                       rel="noreferrer"
                     >
                       {t.projectLinkLabels[index]}
-                      <span aria-hidden="true">↗</span>
+                      <span aria-hidden="true">
+                        <ArrowUpRight size={14} />
+                      </span>
                     </a>
                   )}
                   {t.projectDemoLinks[index] && (
@@ -116,7 +122,9 @@ const Projects = ({ t }) => {
                       rel="noreferrer"
                     >
                       {t.projectDemoLabel}
-                      <span aria-hidden="true">↗</span>
+                      <span aria-hidden="true">
+                        <ArrowUpRight size={14} />
+                      </span>
                     </a>
                   )}
                 </div>
@@ -237,7 +245,9 @@ const Projects = ({ t }) => {
                         rel="noreferrer"
                       >
                         {t.projectLinkLabels[selectedProjectIndex]}
-                        <span aria-hidden="true">↗</span>
+                        <span aria-hidden="true">
+                          <ArrowUpRight size={15} />
+                        </span>
                       </a>
                     )}
                     {t.projectDemoLinks[selectedProjectIndex] && (
@@ -248,7 +258,9 @@ const Projects = ({ t }) => {
                         rel="noreferrer"
                       >
                         {t.projectDemoLabel}
-                        <span aria-hidden="true">↗</span>
+                        <span aria-hidden="true">
+                          <ArrowUpRight size={15} />
+                        </span>
                       </a>
                     )}
                   </div>
