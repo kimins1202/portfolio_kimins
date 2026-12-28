@@ -1,7 +1,8 @@
+import { Fragment } from "react";
 import duck from "../assets/duck-cursor.svg";
 import duckVariant from "../assets/duck-cursor-link.svg";
 
-const ducks = Array.from({ length: 24 }, (_, index) => index);
+const ducks = Array.from({ length: 16 }, (_, index) => index);
 
 const RollingBanner = () => {
   return (
@@ -13,12 +14,19 @@ const RollingBanner = () => {
             key={copy}
           >
             {ducks.map((index) => (
-              <img
-                className="rolling-duck"
-                key={index}
-                src={index % 4 === 2 ? duckVariant : duck}
-                alt=""
-              />
+              <Fragment key={index}>
+                <span
+                  className="rolling-duck-wrap"
+                  style={{ "--swim-delay": `${(index % 7) * -0.18}s` }}
+                >
+                  <img
+                    className="rolling-duck"
+                    src={index % 4 === 2 ? duckVariant : duck}
+                    alt=""
+                  />
+                </span>
+                {(index + 1) % 4 === 0 && <span className="rolling-word">KIMINS</span>}
+              </Fragment>
             ))}
           </div>
         ))}

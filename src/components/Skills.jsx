@@ -6,9 +6,9 @@ const Skills = ({ t }) => {
       <div className="skills-header">
         <div className="section-label">{t.skillsLabel}</div>
 
-        <h2 className="skills-title">
-          {t.skillsTitle[0]}
-          {t.skillsTitle[1] && <span> {t.skillsTitle[1]}</span>}
+        <h2 className="skills-title section-title">
+          {t.skillsTitle[0] && <span className="title-base">{t.skillsTitle[0]}</span>}
+          {t.skillsTitle[1] && <span className="title-accent">{t.skillsTitle[1]}</span>}
         </h2>
       </div>
 

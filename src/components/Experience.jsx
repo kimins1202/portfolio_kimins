@@ -6,16 +6,18 @@ const Experience = ({ t }) => {
       <div className="section-label">{t.experienceLabel}</div>
 
       <div className="experience-header">
-        <h2 className="experience-title">
-          {t.experienceTitle[0]}
-          {t.experienceTitle[1] && <span>{t.experienceTitle[1]}</span>}
+        <h2 className="experience-title section-title">
+          {t.experienceTitle[0] && <span className="title-base">{t.experienceTitle[0]}</span>}
+          {t.experienceTitle[1] && <span className="title-accent">{t.experienceTitle[1]}</span>}
         </h2>
       </div>
 
       <article className="experience-card">
-        <div className="experience-period">{t.experiencePeriod}</div>
         <div className="experience-main">
-          <h3>{t.experienceRole}</h3>
+          <div className="experience-heading">
+            <h3>{t.experienceRole}</h3>
+            <div className="experience-period">{t.experiencePeriod}</div>
+          </div>
           <strong>
             {t.experienceCompany} · {t.experienceLocation}
           </strong>

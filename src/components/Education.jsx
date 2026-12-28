@@ -2,9 +2,9 @@ const Education = ({ t }) => {
   return (
     <section className="about-education" id="education" aria-labelledby="education-title">
       <div className="education-header">
-        <h3 className="education-title" id="education-title">
-          {t.educationTitle[0]}
-          {t.educationTitle[1] && <span>{t.educationTitle[1]}</span>}
+        <h3 className="education-title section-title" id="education-title">
+          {t.educationTitle[0] && <span className="title-base">{t.educationTitle[0]}</span>}
+          {t.educationTitle[1] && <span className="title-accent">{t.educationTitle[1]}</span>}
         </h3>
       </div>
 

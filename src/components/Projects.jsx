@@ -4,23 +4,23 @@ import TechnologyLogo from "./TechnologyLogo";
 const projectCoverImages = [
   [
     {
-      src: `${import.meta.env.BASE_URL}images/mekoedu-screen.png`,
+      src: `${import.meta.env.BASE_URL}images/mekoedu-screen.webp`,
       className: "project-cover-image-1",
     },
     {
-      src: `${import.meta.env.BASE_URL}images/mekoedu-splash.png`,
+      src: `${import.meta.env.BASE_URL}images/mekoedu-splash.webp`,
       className: "project-cover-image-1-secondary",
     },
   ],
   [
     {
-      src: `${import.meta.env.BASE_URL}images/spacesoul-home.png`,
+      src: `${import.meta.env.BASE_URL}images/spacesoul-home.webp`,
       className: "project-cover-image-2",
     },
   ],
   [
     {
-      src: `${import.meta.env.BASE_URL}images/nutrimate-home.png`,
+      src: `${import.meta.env.BASE_URL}images/nutrimate-home.webp`,
       className: "project-cover-image-3",
     },
   ],
@@ -43,9 +43,9 @@ const Projects = ({ t }) => {
       <div className="projects-header">
         <div className="section-label">{t.projectsLabel}</div>
 
-        <h2 className="projects-title">
-          {t.projectsTitle[0]}
-          {t.projectsTitle[1] && <span> {t.projectsTitle[1]}</span>}
+        <h2 className="projects-title section-title">
+          {t.projectsTitle[0] && <span className="title-base">{t.projectsTitle[0]}</span>}
+          {t.projectsTitle[1] && <span className="title-accent">{t.projectsTitle[1]}</span>}
         </h2>
       </div>
 
@@ -68,6 +68,7 @@ const Projects = ({ t }) => {
                     alt=""
                     aria-hidden="true"
                     loading="lazy"
+                    decoding="async"
                     key={image.src}
                   />
                 ))}
@@ -170,6 +171,7 @@ const Projects = ({ t }) => {
                     src={image.src}
                     alt={selectedProject[1]}
                     loading="lazy"
+                    decoding="async"
                   />
                 ))}
               </div>

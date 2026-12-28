@@ -7,9 +7,9 @@ const About = ({ t }) => {
 
       <div className="about-content">
         <div>
-          <h2 className="about-title">
-            {t.aboutTitle[0]}
-            {t.aboutTitle[1] && <span>{t.aboutTitle[1]}</span>}
+          <h2 className="about-title section-title">
+            {t.aboutTitle[0] && <span className="title-base">{t.aboutTitle[0]}</span>}
+            {t.aboutTitle[1] && <span className="title-accent">{t.aboutTitle[1]}</span>}
           </h2>
         </div>
 
