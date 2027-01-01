@@ -1,6 +1,11 @@
+import { useState } from "react";
+import { ArrowUpRight } from "lucide-react";
 import avatar from "../assets/avatar.svg";
+import avatarPhoto from "../assets/avatar-photo.jpg";
 
 const Hero = ({ t }) => {
+  const [isPhotoShown, setIsPhotoShown] = useState(false);
+
   return (
     <section className="hero-section" id="home">
       <div className="hero-glow"></div>
@@ -61,6 +66,7 @@ const Hero = ({ t }) => {
             <div className="hero-actions">
               <a href="#projects" className="hero-button hero-button-primary">
                 {t.viewProjects}
+                <ArrowUpRight className="hero-button-arrow" size={12} aria-hidden="true" />
               </a>
 
               <a href="#contact" className="hero-button hero-button-secondary">
@@ -79,11 +85,20 @@ const Hero = ({ t }) => {
 
             <div className="hero-avatar-ring"></div>
 
-            <img
-              src={avatar}
-              alt="Kimins anime avatar"
-              className="hero-avatar"
-            />
+            <button
+              type="button"
+              className={`hero-avatar-toggle${isPhotoShown ? " is-flipped" : ""}`}
+              aria-label={isPhotoShown ? t.switchToIllustratedAvatar : t.switchToPhotoAvatar}
+              aria-pressed={isPhotoShown}
+              onClick={() => setIsPhotoShown((shown) => !shown)}
+            >
+              <span className="hero-avatar-reveal">
+                <span className="hero-avatar-flipper">
+                  <img className="hero-avatar-face hero-avatar-front" src={avatar} alt="" />
+                  <img className="hero-avatar-face hero-avatar-back" src={avatarPhoto} alt="" />
+                </span>
+              </span>
+            </button>
           </div>
 
           <div className="hero-side-text">
