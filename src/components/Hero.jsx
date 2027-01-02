@@ -45,7 +45,7 @@ const Hero = ({ t }) => {
             </h1>
 
             {/* REAL NAME */}
-            <p className="hero-real-name">Nguyễn Kim Yến</p>
+            <p className="hero-real-name">{t.realName}</p>
 
             {/* ROLE */}
             <div className="hero-role">

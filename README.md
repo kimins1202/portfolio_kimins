@@ -138,7 +138,7 @@ I'm open to opportunities, collaborations, and new challenges in software develo
 - **GitHub:** [kimins1202](https://github.com/kimins1202)
 - **Facebook:** [kim.yen.120205](https://www.facebook.com/kim.yen.120205/?locale=vi_VN)
 - **Email:** [nguyenkimyen120205@gmail.com](mailto:nguyenkimyen120205@gmail.com)
-- **Phone:** [0867169414](tel:0867169414)
+- **Phone:** [+84 867 169 414](tel:+84867169414)
 
 ---
 
@@ -262,7 +262,7 @@ Mình đang mở rộng cơ hội thực tập, hợp tác và thử thách mớ
 - **GitHub:** [kimins1202](https://github.com/kimins1202)
 - **Facebook:** [kim.yen.120205](https://www.facebook.com/kim.yen.120205/?locale=vi_VN)
 - **Email:** [nguyenkimyen120205@gmail.com](mailto:nguyenkimyen120205@gmail.com)
-- **Điện thoại:** [0867169414](tel:0867169414)
+- **Điện thoại:** [+84 867 169 414](tel:+84867169414)
 
 ---
 
@@ -386,7 +386,7 @@ MEKOSOFTが開発したデジタル学習体験を提供するモバイル学習
 - **GitHub:** [kimins1202](https://github.com/kimins1202)
 - **Facebook:** [kim.yen.120205](https://www.facebook.com/kim.yen.120205/?locale=vi_VN)
 - **Email:** [nguyenkimyen120205@gmail.com](mailto:nguyenkimyen120205@gmail.com)
-- **電話番号:** [0867169414](tel:0867169414)
+- **電話番号:** [+84 867 169 414](tel:+84867169414)
 
 ---
 

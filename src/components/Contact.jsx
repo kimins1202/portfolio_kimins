@@ -45,13 +45,13 @@ const Contact = ({ t }) => {
             </span>
             <ArrowUpRight className="contact-card-arrow" size={18} aria-hidden="true" />
           </a>
-          <a href="tel:0867169414" className="contact-card">
+          <a href="tel:+84867169414" className="contact-card">
             <span className="contact-card-icon">
               <Phone size={19} aria-hidden="true" />
             </span>
             <span className="contact-card-copy">
               <span>{t.phoneLabel}</span>
-              <strong>0867169414</strong>
+              <strong>+84 867 169 414</strong>
             </span>
             <ArrowUpRight className="contact-card-arrow" size={18} aria-hidden="true" />
           </a>
